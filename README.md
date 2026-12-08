@@ -1,10 +1,12 @@
 - 👋 Hi, I’m @jsieve18
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning html
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me 
-
-<!---
-jsieve18/jsieve18 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 👀 I’m interested in IT Support, Computer 
+- 🌱 I’m currently learning Information Technology @Campus
+- 💞️ I’m looking to collaborate on Tech support and Coding
+- 📫 How to reach me jsieve@my.campus.edu or jacobsieve453@gmail.com 6124371818 linkedin.com/in/jacob-sieve
+Building toward a career in Tech and Cybersecurity
+Outside of Tech I'm Catholic who likes Gaming, Fitness and the Outdoors
+Currently building skills in Coding, Computer repair, IT support and Troubleshooting 
+Member of Fraternity of Saint Michael
+Always happy to help in Tech Support and computer repair 
+Always Learning Always growing
+Minnesota Proud!
