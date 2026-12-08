@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @jsieve18
-- 👀 I’m interested in it support, Computer repair
+- 👀 I’m interested in it support, computer repair
 - 🌱 I’m currently learning Information Technology @Campus
 - 💞️ I’m looking to collaborate on Tech support and Coding
 - 📫 How to reach me jsieve@my.campus.edu or jacobsieve453@gmail.com 6124371818 https://www.linkedin.com/in/jacob-sieve-462727177/?locale=en
